@@ -1,30 +1,49 @@
 # Week 1 – Excel & Data Fundamentals
 
 ## Overview
-This week focuses on learning Excel fundamentals and performing basic data analysis using the Global Superstore 2016 dataset.
+Performed data cleaning and basic sales analysis using the Global Superstore 2016 dataset.
 
 ## Topics Covered
-- Excel Basics: Navigation and formulas (SUM, AVERAGE, COUNT)
-- Data Cleaning Techniques
-- Pivot Tables and Data Summarization
-- Descriptive Statistics: Mean, Median, Mode and Variance
-- Conditional Formatting and Data Visualization
+- Excel formulas and data cleaning
+- Pivot Tables and data summarization
+- Mean, Median, Mode and Variance
+- Conditional Formatting and Charts
 
-## Project: Sales Performance Analysis Dashboard
-
-Analyzed the Global Superstore dataset to understand sales performance through:
-
-- Total Revenue
-- Sales by Category
-- Yearly Sales Trends
-- Region-wise Sales
-- Sub-Category-wise Revenue
+## Project: Sales Performance Analysis
+Analyzed sales by category, region, sub-category and year, and created summary tables and visualizations.
 
 ## Tools Used
 - Microsoft Excel
-- Data Analysis and Visualization
 
-## Project Deliverable
-`Global_Superstore_Analysis.xlsx` – Contains the analyzed dataset, summary tables, statistical calculations, charts and cleaning audit.
+## Deliverable
+`Global_Superstore_Analysis.xlsx` – Analyzed dataset, summary tables, statistics and charts.
 
-**Status:** Week 1 Project Work
+**Status:** Completed
+
+
+# Week 2 – Python & SQL for Data Analysis
+
+## Overview
+Performed sales data analysis using Python and PostgreSQL with a 200-row sales dataset.
+
+## Topics Covered
+- Data loading and exploration using Pandas
+- Missing values and duplicate handling
+- Grouping, sorting and revenue analysis
+- Correlation Matrix and Heatmap
+- SQL queries, filtering and aggregations
+- Joins, Subqueries and CASE statements
+
+## Project: Sales Data Analysis
+Analyzed category-wise revenue, customer sales, average order value and numerical relationships.
+
+## Tools Used
+- Python (Google Colab, Pandas)
+- PostgreSQL (pgAdmin 4)
+
+## Deliverables
+- `Week2_Pandas_Analysis.ipynb` – Python analysis notebook.
+- `week2_sales_analysis_postgresql.sql` – SQL queries and dataset setup.
+- `sales_data.csv` – Sales dataset.
+
+**Status:** Completed
